@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvjhhetr7j7va"]
+
+[ext_resource type="Script" path="res://scripts/pushable.cs" id="1_r3aaf"]
+[ext_resource type="ArrayMesh" uid="uid://dwotp2gyp0781" path="res://assets/medieval_town/Medieval Town - Free Sample-0-Crate-0.obj" id="2_fxdhs"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_t3nlw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w5lkp"]
+
+[node name="PushBox" type="RigidBody3D" groups=["pushable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.24969, 4.05789, 1.73361)
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_t3nlw")
+script = ExtResource("1_r3aaf")
+
+[node name="Box" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.45643, 0, 0)
+mesh = ExtResource("2_fxdhs")
+skeleton = NodePath("../../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0.143146, 0.207226, 0.445367)
+shape = SubResource("BoxShape3D_w5lkp")

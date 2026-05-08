@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://crm4a4ltu37jr"
+path="res://.godot/imported/CountrySide-5-House.obj-52154a2b2179d9035a6d37474eccea58.mesh"
+
+[deps]
+
+files=["res://.godot/imported/CountrySide-5-House.obj-52154a2b2179d9035a6d37474eccea58.mesh"]
+
+source_file="res://assets/medieval_town/CountrySide-5-House.obj"
+dest_files=["res://.godot/imported/CountrySide-5-House.obj-52154a2b2179d9035a6d37474eccea58.mesh", "res://.godot/imported/CountrySide-5-House.obj-52154a2b2179d9035a6d37474eccea58.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

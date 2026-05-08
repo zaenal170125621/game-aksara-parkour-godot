@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c2f0hs7nhl305"
+path="res://.godot/imported/Medieval Town - Free Sample-3-Trolley.obj-eaabae77a4ed285baa9aeb0c77912ab1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Medieval Town - Free Sample-3-Trolley.obj-eaabae77a4ed285baa9aeb0c77912ab1.mesh"]
+
+source_file="res://assets/medieval_town/Medieval Town - Free Sample-3-Trolley.obj"
+dest_files=["res://.godot/imported/Medieval Town - Free Sample-3-Trolley.obj-eaabae77a4ed285baa9aeb0c77912ab1.mesh", "res://.godot/imported/Medieval Town - Free Sample-3-Trolley.obj-eaabae77a4ed285baa9aeb0c77912ab1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

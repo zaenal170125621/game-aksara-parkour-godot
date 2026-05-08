@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://813i8xbpqi0l"
+path="res://.godot/imported/Medieval Town - Free Sample-4-Rock.obj-5e87784746c301175872d96937f090a4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Medieval Town - Free Sample-4-Rock.obj-5e87784746c301175872d96937f090a4.mesh"]
+
+source_file="res://assets/medieval_town/Medieval Town - Free Sample-4-Rock.obj"
+dest_files=["res://.godot/imported/Medieval Town - Free Sample-4-Rock.obj-5e87784746c301175872d96937f090a4.mesh", "res://.godot/imported/Medieval Town - Free Sample-4-Rock.obj-5e87784746c301175872d96937f090a4.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

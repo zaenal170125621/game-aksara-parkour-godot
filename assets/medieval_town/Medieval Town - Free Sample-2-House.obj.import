@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dt7j2cpnm2j5s"
+path="res://.godot/imported/Medieval Town - Free Sample-2-House.obj-812b3a2cd01b71ad48fc9935f76b9acf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Medieval Town - Free Sample-2-House.obj-812b3a2cd01b71ad48fc9935f76b9acf.mesh"]
+
+source_file="res://assets/medieval_town/Medieval Town - Free Sample-2-House.obj"
+dest_files=["res://.godot/imported/Medieval Town - Free Sample-2-House.obj-812b3a2cd01b71ad48fc9935f76b9acf.mesh", "res://.godot/imported/Medieval Town - Free Sample-2-House.obj-812b3a2cd01b71ad48fc9935f76b9acf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
